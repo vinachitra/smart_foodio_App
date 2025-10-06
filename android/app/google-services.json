@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "149266910101",
+    "project_id": "food-recognizer-app-eb9fe",
+    "storage_bucket": "food-recognizer-app-eb9fe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:149266910101:android:96199e605fcecedf85849c",
+        "android_client_info": {
+          "package_name": "com.example.foodrecognizerapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOJxRk4LnzyCUsaYGUJhXghw_Z9sUJgpQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:149266910101:android:fa33e66ce5f7654b85849c",
+        "android_client_info": {
+          "package_name": "com.example.smart_foodio_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOJxRk4LnzyCUsaYGUJhXghw_Z9sUJgpQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
